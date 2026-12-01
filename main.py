@@ -36,8 +36,8 @@ sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "ven
 import makefun_bars
 
 SYMBOL = "CBBTC"
-CORE_USD = 900
-WASH_USD = 100
+CORE_USD = 880
+WASH_USD = 110
 WASH_PAIRS = 11
 MAX_SLIPPAGE_BPS = 10_000
 
